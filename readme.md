@@ -20,7 +20,7 @@ Using Python, I practiced sending requests to Zyte API, processing responses, an
 
 ## 🛠 Technologies Used
 
-- Python 🐍
+- Python 
 - Zyte API
 - Requests
 - JSON Processing
